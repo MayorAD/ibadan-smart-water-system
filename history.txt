@@ -1,0 +1,3 @@
+Bill: 2000.0 litres = 16000.0 Naira
+Tank: 2000.0 / 6000.0 litres, Power: yes
+Quality: pH 7.0, Contaminants: none
